@@ -1,7 +1,10 @@
 # EFZ Viewpoint Scope Zoom Fix
 
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850816467)
+
 Project Zomboid Build 42 mod. Stops Project Viewpoint QOL's mouse-wheel camera zoom while the player is aiming, so the wheel only zooms the Escape From Zomboid Firearms scope and no longer pulls the camera out to third person. Wheel camera zoom works as normal when not aiming.
 
+- **Workshop ID:** `3850816467`
 - **Mod ID:** `EFZViewpointScopeZoomFix`
 - **Requires:** Project Viewpoint QOL (`ProjectViewpointQOL`)
 - **Made for:** Escape From Zomboid Firearms (`EscapeFromZomboidFirearms`); works with any aimed optic
