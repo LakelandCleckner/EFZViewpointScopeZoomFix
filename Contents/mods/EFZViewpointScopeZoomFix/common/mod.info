@@ -1,0 +1,12 @@
+name=EFZ Viewpoint Scope Zoom Fix
+id=EFZViewpointScopeZoomFix
+author=JustChoochit
+description=Stops Project Viewpoint QOL's mouse-wheel camera zoom while aiming, so scrolling only zooms your Escape From Zomboid Firearms scope. Camera zoom works as normal when you're not aiming.
+description=
+description=Credits: Project Viewpoint by ellu and norkus. Project Viewpoint QOL by KodeMan. Escape From Zomboid Firearms by Manul.
+require=ProjectViewpointQOL
+loadModAfter=ProjectViewpointQOL;EscapeFromZomboidFirearms
+versionMin=42.13
+modversion=1.1
+poster=poster.png
+icon=icon.png

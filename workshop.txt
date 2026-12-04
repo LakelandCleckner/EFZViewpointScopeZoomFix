@@ -1,11 +1,20 @@
 version=1
-title=Viewpoint QOL Scope Zoom Fix
-description=Stops Project Viewpoint QOL's mouse-wheel camera zoom while you're aiming, so scrolling only zooms your scope and doesn't pull the camera out to third person.
+title=EFZ Viewpoint Scope Zoom Fix
+description=Stops Project Viewpoint QOL's mouse-wheel camera zoom while you're aiming, so scrolling only zooms your Escape From Zomboid Firearms scope and doesn't pull the camera out to third person.
 description=
 description=Camera zoom with the wheel works as normal when you're not aiming.
 description=
-description=Requires Project Viewpoint QOL. Client-side, safe to add to existing saves and servers.
+description=Requires Project Viewpoint QOL. Made for Escape From Zomboid Firearms; works with any aimed optic. Client-side, safe to add to existing saves and servers.
 description=
-description=Mod ID: ViewpointQOLScopeZoomFix
-tags=Build 42;Interface;Misc
+description=[h2]Credits[/h2]
+description=[list]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528]Project Viewpoint[/url] by ellu and norkus
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811256204]Project Viewpoint QOL[/url] by KodeMan
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824755284]Escape From Zomboid Firearms[/url] by Manul
+description=[/list]
+description=
+description=Source: https://github.com/LakelandCleckner/EFZViewpointScopeZoomFix
+description=
+description=Mod ID: EFZViewpointScopeZoomFix
+tags=Build 42;Interface;Misc;Weapons
 visibility=public

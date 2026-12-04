@@ -1,6 +1,7 @@
--- Viewpoint QOL Scope Zoom Fix
+-- EFZ Viewpoint Scope Zoom Fix
 -- Author: JustChoochit
--- While aiming, Viewpoint QOL leaves the mouse wheel alone so it only drives scope zoom.
+-- While aiming, Project Viewpoint QOL leaves the mouse wheel alone so it only drives scope zoom
+-- (Escape From Zomboid Firearms scopes and any other aimed optic).
 
 local function isAiming()
     local player = getSpecificPlayer(0)
@@ -8,15 +9,15 @@ local function isAiming()
 end
 
 local function patch()
-    if type(ProjectViewpointQOL) ~= "table" or ProjectViewpointQOL.scopeZoomFixApplied then return end
+    if type(ProjectViewpointQOL) ~= "table" or ProjectViewpointQOL.efzScopeZoomFixApplied then return end
     local original = ProjectViewpointQOL.handsConsumesWheel
     ProjectViewpointQOL.handsConsumesWheel = function(...)
         if isAiming() then return true end
         if original then return original(...) end
         return false
     end
-    ProjectViewpointQOL.scopeZoomFixApplied = true
-    print("[ViewpointQOLScopeZoomFix] Applied")
+    ProjectViewpointQOL.efzScopeZoomFixApplied = true
+    print("[EFZViewpointScopeZoomFix] Applied")
 end
 
 patch()
