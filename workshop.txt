@@ -1,0 +1,11 @@
+version=1
+title=Viewpoint QOL Scope Zoom Fix
+description=Stops Project Viewpoint QOL's mouse-wheel camera zoom while you're aiming, so scrolling only zooms your scope and doesn't pull the camera out to third person.
+description=
+description=Camera zoom with the wheel works as normal when you're not aiming.
+description=
+description=Requires Project Viewpoint QOL. Client-side, safe to add to existing saves and servers.
+description=
+description=Mod ID: ViewpointQOLScopeZoomFix
+tags=Build 42;Interface;Misc
+visibility=public
